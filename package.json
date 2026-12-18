@@ -1,0 +1,14 @@
+{
+  "name": "lead-desk-mcp",
+  "version": "1.0.0",
+  "description": "A small lead board with an MCP server, so a founder can work the sales pipeline from inside Claude, with guardrails on every write.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/",
+    "mcp": "node src/mcp-server.js",
+    "serve": "node src/http-server.js"
+  }
+}
