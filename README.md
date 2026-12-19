@@ -106,7 +106,7 @@ Then ask: *"Give me a pipeline summary"*, *"Which open leads have gone quiet?"*,
 ```sh
 npm run serve                 # http://127.0.0.1:8787, needs INGEST_SECRET in .env
 curl -X POST http://127.0.0.1:8787/api/ingest -H "X-Ingest-Secret: $INGEST_SECRET" \
-  -H "Content-Type: application/json" -d '{"source":"website","name":"Jane Example","phone":"+91 90000 00099","requirement":"Demo"}'
+  -H "Content-Type: application/json" -d '{"source":"website","name":"Jane Example","phone":"+91 90000 00000","requirement":"Demo"}'
 curl -X POST http://127.0.0.1:8787/api/nudge -H "X-Ingest-Secret: $INGEST_SECRET" -d '{"dry_run":true}'
 ```
 
