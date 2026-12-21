@@ -1,5 +1,22 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>lead-desk-mcp demo</title><meta name="description" content="A lead board with an MCP server and guardrails on every write. Every output on this page came from running the repo's own code against its fake seed data."><style>{GH_CSS}</style></head><body>
+<title>lead-desk-mcp demo</title><meta name="description" content="A lead board with an MCP server and guardrails on every write. Every output on this page came from running the repo's own code against its fake seed data."><style>
+:root{--ink:#1f2328;--muted:#59636e;--line:#d1d9e0;--bg:#f6f8fa;--ok:#1a7f37;--no:#cf222e}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{padding:32px 40px;border-bottom:1px solid var(--line);background:var(--bg)}header h1{margin:0 0 6px;font-size:26px}header p{margin:0;color:var(--muted);max-width:900px}
+nav{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}nav a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-size:14px}
+main{max-width:1320px;margin:0 auto;padding:8px 40px 64px}section.repo{padding-top:32px}h2{font-size:24px;margin:0 0 4px}h3{font-size:18px;margin:32px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 8px}img{display:block;max-width:100%;border:1px solid var(--line);border-radius:6px}
+.shot{max-height:900px;overflow:auto;border:1px solid var(--line);border-radius:6px}.shot img{border:0}
+pre.out{background:#0d1117;color:#e6edf3;padding:12px 14px;border-radius:6px;font:12.5px/1.45 ui-monospace,Consolas,monospace;overflow:auto;white-space:pre-wrap;word-break:break-word;margin:4px 0 0;max-height:420px}
+pre.tree{background:var(--bg);color:var(--ink);max-height:none}
+table.data{border-collapse:collapse;width:100%;font-size:13.5px}table.data th,table.data td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}table.data th{background:var(--bg)}
+.b{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;color:#fff;margin-right:6px}.b.ok{background:var(--ok)}.b.no{background:var(--no)}
+.call{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}.ch{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.why{color:var(--muted)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;margin-top:8px}.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pair{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:16px;align-items:start}
+details{margin:8px 0}summary{cursor:pointer;font-weight:600}.note{background:#fff8c5;border:1px solid #d4a72c66;padding:10px 14px;border-radius:6px}
+@media(max-width:900px){.cols,.pair{grid-template-columns:1fr}main,header{padding-left:16px;padding-right:16px}}
+</style></head><body>
 <header><h1>lead-desk-mcp demo</h1><p>A lead board with an MCP server and guardrails on every write. Every output on this page came from running the repo's own code against its fake seed data.</p>
 <nav><a href="https://github.com/AnshTandon05/lead-desk-mcp">View the code on GitHub</a><a href="#demo">Demo</a><a href="#data">Sample data</a><a href="#checks">Checks</a></nav></header>
 <main><section class="repo" id="demo"><h2>Real MCP tool calls against the seed data</h2>
