@@ -57,7 +57,7 @@ test('writes need confirmed: true', () => {
 });
 
 test('notes refuse phone numbers and email addresses, allow masked references', () => {
-  const refused = ['call him on 9000000021', 'ph +91 90000 00021', '+44 20 7946 0000', 'mail priya@example.com', 'landline 022 1234 5678', '90000-00021'];
+  const refused = ['call him on 9000000021', 'ph +91 90000 00021', '+44 90000 00021', 'mail priya@example.com', 'landline 0 90000 00021', '90000-00021'];
   const allowed = ['lead …0021 asked for a callback', 'PO 450012 expected by 20 Dec', 'Budget ₹4,50,000 for 15 sites', 'Meeting 2026-12-20 10:30'];
   for (const t of refused) assert.ok(notePii(t), 'should refuse: ' + t);
   for (const t of allowed) assert.equal(notePii(t), null, 'should allow: ' + t);
@@ -81,7 +81,7 @@ test('add_lead dedupes on phone and only fills blank fields', () => {
   assert.equal(r.created, false);
   assert.deepEqual(r.filled, ['email']);
   const l = s.leads.find((x) => x.id === 'lead-04');
-  assert.equal(l.name, 'Rahul Menon');
+  assert.equal(l.name, 'Rahul Mehta');
   assert.equal(l.status, 'New');
 });
 

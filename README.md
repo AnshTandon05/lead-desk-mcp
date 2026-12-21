@@ -2,11 +2,11 @@
 
 A small lead board with an MCP server, so a founder can work the sales pipeline from inside Claude, with guardrails on every write.
 
-This is a clean, runnable template of a system I built and run in production at a B2B hardware company. The production version runs on Cloudflare Pages and D1, behind OAuth, with a full board UI. This repo keeps the parts that carry the idea: the MCP tools and their safeguards, the ingest endpoint, the idle-lead nudge, and the prompt-injection test. It runs on plain Node with no dependencies and ships with 15 made-up leads.
+This is a clean, runnable template of a system I built and run in production at a B2B hardware company. This repo keeps the parts that carry the idea: the MCP tools and their safeguards, the ingest endpoint, the idle-lead nudge, and the prompt-injection test. It runs on plain Node with no dependencies and ships with 15 made-up leads.
 
 ## The problem
 
-Sales leads came in from four places: website forms, a partner page, click-to-WhatsApp ads and calls from a retail campaign. Each landed somewhere different, so nobody could see which leads were waiting and follow-up slipped. One snapshot showed every open lead idle for 3–4 days, most still at "New".
+Sales leads came in from four places: website forms, a partner page, click-to-WhatsApp ads and calls from a retail campaign. Each landed somewhere different, so nobody could see which leads were waiting and follow-up slipped.
 
 The CEO also wanted to work the pipeline from where he already spends his day, inside Claude: "summarise the pipeline", "what's gone quiet", "add this lead", "note that I called them". That means an AI that can read and write a sales database whose fields are typed by members of the public. So the guardrails matter as much as the tools.
 
@@ -106,11 +106,30 @@ Then ask: *"Give me a pipeline summary"*, *"Which open leads have gone quiet?"*,
 ```sh
 npm run serve                 # http://127.0.0.1:8787, needs INGEST_SECRET in .env
 curl -X POST http://127.0.0.1:8787/api/ingest -H "X-Ingest-Secret: $INGEST_SECRET" \
-  -H "Content-Type: application/json" -d '{"source":"website","name":"Jane Example","phone":"+91 90000 00000","requirement":"Demo"}'
+  -H "Content-Type: application/json" -d '{"source":"website","name":"Kavya Mehta","phone":"+91 90000 00000","requirement":"Demo"}'
 curl -X POST http://127.0.0.1:8787/api/nudge -H "X-Ingest-Secret: $INGEST_SECRET" -d '{"dry_run":true}'
 ```
 
 Run the nudge once a day from any scheduler. It's a dry run unless you send `"dry_run": false` and set `MAIL_WEBHOOK_URL`. The digest names leads by name, company and the last four digits of the phone only.
+
+## Production setup
+
+To run it for a real team, in outline:
+
+1. Deploy the board as an Apps Script web app, with the lead store in a spreadsheet you own.
+2. Set these environment variables (placeholders shown):
+
+   ```sh
+   LEAD_DESK_USER=<your name>
+   INGEST_SECRET=<long random secret>
+   BOARD_URL=https://<your-board>.example.com
+   MAIL_WEBHOOK_URL=https://<your-mail-webhook>.example.com
+   DIGEST_TO=<sales-team>@example.com
+   ```
+
+3. Point your website forms and WhatsApp webhook at `POST /api/ingest` with the `X-Ingest-Secret` header.
+4. Schedule `POST /api/nudge` once a day.
+5. Connect the MCP server to Claude as shown under Setup.
 
 ## What the production version adds
 
