@@ -1,0 +1,80 @@
+{
+ "ok": true,
+ "editors": [
+  {
+   "name": "Tara",
+   "role": "admin",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "sales",
+    "govt"
+   ],
+   "perms": [
+    "reports"
+   ],
+   "email": ""
+  },
+  {
+   "name": "Nilesh",
+   "role": "editor",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "sales",
+    "govt"
+   ],
+   "perms": [
+    "reports"
+   ],
+   "email": ""
+  },
+  {
+   "name": "Farhan",
+   "role": "editor",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "sales"
+   ],
+   "perms": [],
+   "email": ""
+  },
+  {
+   "name": "Rustom",
+   "role": "editor",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "sales"
+   ],
+   "perms": [],
+   "email": ""
+  },
+  {
+   "name": "Zubin",
+   "role": "editor",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "govt"
+   ],
+   "perms": [
+    "reports"
+   ],
+   "email": ""
+  },
+  {
+   "name": "Leela",
+   "role": "editor",
+   "active": 1,
+   "created_at": "2026-12-22T07:35:14.941Z",
+   "access": [
+    "sales"
+   ],
+   "perms": [],
+   "email": ""
+  }
+ ],
+ "log": []
+}

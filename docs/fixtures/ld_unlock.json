@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "session": "demo-session",
+ "me": {
+  "name": "Tara",
+  "role": "admin",
+  "access": [
+   "sales",
+   "govt"
+  ],
+  "perms": [
+   "reports"
+  ]
+ }
+}

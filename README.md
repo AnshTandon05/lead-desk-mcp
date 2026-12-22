@@ -2,7 +2,11 @@
 
 A small lead board with an MCP server, so a founder can work the sales pipeline from inside Claude, with guardrails on every write.
 
-This is a clean, runnable template of a system I built and run in production at a B2B hardware company. This repo keeps the parts that carry the idea: the MCP tools and their safeguards, the ingest endpoint, the idle-lead nudge, and the prompt-injection test. It runs on plain Node with no dependencies and ships with 15 made-up leads.
+This is a clean, runnable template of a system I built and run in production at a B2B networking and security company. This repo keeps the parts that carry the idea: the MCP tools and their safeguards, the ingest endpoint, the idle-lead nudge, and the prompt-injection test. It runs on plain Node with no dependencies and ships with 15 made-up leads.
+
+**Try it:**
+- [Lead Desk demo](https://anshtandon05.github.io/lead-desk-mcp/): the production board's real front end, running on fake data in your browser. Nothing is sent anywhere.
+- [Claude connector walkthrough](https://anshtandon05.github.io/lead-desk-mcp/mcp.html): five real MCP tool calls from this repo's server, including the three writes its guardrails refuse.
 
 ## The problem
 

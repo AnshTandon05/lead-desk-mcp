@@ -1,0 +1,734 @@
+{
+ "ok": true,
+ "range": {
+  "from": "2026-11-24",
+  "to": "2026-12-22"
+ },
+ "floor": "2026-11-24",
+ "pipelines": [
+  "sales",
+  "govt"
+ ],
+ "people": [
+  {
+   "name": "Tara",
+   "active": true,
+   "sales": {
+    "owned": 10,
+    "owned_open": 5,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "status_changes": 0,
+    "owner_changes": 0,
+    "notes": 4,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0,
+    "via_claude": 0,
+    "awaiting_first_action": 0,
+    "first_action_median_hours": null,
+    "first_action_samples": 0
+   },
+   "govt": {
+    "owned": 2,
+    "owned_open": 1,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 1,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 1,
+    "won": 0,
+    "lost": 0,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": "2026-12-22T06:36:00.000Z",
+    "last_unlock_at": "2026-12-22T07:35:23.250Z",
+    "active_days": 4,
+    "range_days": 29,
+    "leads_touched": 15,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 0
+     },
+     {
+      "date": "2026-12-10",
+      "n": 0
+     },
+     {
+      "date": "2026-12-11",
+      "n": 0
+     },
+     {
+      "date": "2026-12-12",
+      "n": 0
+     },
+     {
+      "date": "2026-12-13",
+      "n": 0
+     },
+     {
+      "date": "2026-12-14",
+      "n": 0
+     },
+     {
+      "date": "2026-12-15",
+      "n": 0
+     },
+     {
+      "date": "2026-12-16",
+      "n": 0
+     },
+     {
+      "date": "2026-12-17",
+      "n": 0
+     },
+     {
+      "date": "2026-12-18",
+      "n": 0
+     },
+     {
+      "date": "2026-12-19",
+      "n": 3
+     },
+     {
+      "date": "2026-12-20",
+      "n": 0
+     },
+     {
+      "date": "2026-12-21",
+      "n": 0
+     },
+     {
+      "date": "2026-12-22",
+      "n": 11
+     }
+    ],
+    "quiet_days": 0
+   },
+   "connector_calls": 0
+  },
+  {
+   "name": "Nilesh",
+   "active": true,
+   "sales": {
+    "owned": 11,
+    "owned_open": 6,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "status_changes": 0,
+    "owner_changes": 0,
+    "notes": 4,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0,
+    "via_claude": 0,
+    "awaiting_first_action": 0,
+    "first_action_median_hours": 48.7,
+    "first_action_samples": 1
+   },
+   "govt": {
+    "owned": 2,
+    "owned_open": 2,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 0,
+    "owner_changes": 0,
+    "notes": 1,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": "2026-12-20T06:20:00.000Z",
+    "last_unlock_at": "2026-12-20T06:00:00.000Z",
+    "active_days": 3,
+    "range_days": 29,
+    "leads_touched": 5,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 0
+     },
+     {
+      "date": "2026-12-10",
+      "n": 0
+     },
+     {
+      "date": "2026-12-11",
+      "n": 0
+     },
+     {
+      "date": "2026-12-12",
+      "n": 0
+     },
+     {
+      "date": "2026-12-13",
+      "n": 0
+     },
+     {
+      "date": "2026-12-14",
+      "n": 0
+     },
+     {
+      "date": "2026-12-15",
+      "n": 0
+     },
+     {
+      "date": "2026-12-16",
+      "n": 0
+     },
+     {
+      "date": "2026-12-17",
+      "n": 0
+     },
+     {
+      "date": "2026-12-18",
+      "n": 0
+     },
+     {
+      "date": "2026-12-19",
+      "n": 1
+     },
+     {
+      "date": "2026-12-20",
+      "n": 3
+     },
+     {
+      "date": "2026-12-21",
+      "n": 0
+     },
+     {
+      "date": "2026-12-22",
+      "n": 0
+     }
+    ],
+    "quiet_days": 2
+   },
+   "connector_calls": 0
+  },
+  {
+   "name": "Farhan",
+   "active": true,
+   "sales": {
+    "owned": 11,
+    "owned_open": 6,
+    "added": 1,
+    "archived": 5,
+    "restored": 0,
+    "status_changes": 13,
+    "owner_changes": 3,
+    "notes": 32,
+    "forward": 13,
+    "won": 0,
+    "lost": 0,
+    "idle": 0,
+    "via_claude": 1,
+    "awaiting_first_action": 2,
+    "first_action_median_hours": null,
+    "first_action_samples": 0
+   },
+   "govt": {
+    "owned": 0,
+    "owned_open": 0,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": "2026-12-22T05:00:00.000Z",
+    "last_unlock_at": "2026-12-22T04:00:00.000Z",
+    "active_days": 29,
+    "range_days": 29,
+    "leads_touched": 35,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 1
+     },
+     {
+      "date": "2026-12-10",
+      "n": 1
+     },
+     {
+      "date": "2026-12-11",
+      "n": 1
+     },
+     {
+      "date": "2026-12-12",
+      "n": 1
+     },
+     {
+      "date": "2026-12-13",
+      "n": 1
+     },
+     {
+      "date": "2026-12-14",
+      "n": 1
+     },
+     {
+      "date": "2026-12-15",
+      "n": 1
+     },
+     {
+      "date": "2026-12-16",
+      "n": 2
+     },
+     {
+      "date": "2026-12-17",
+      "n": 2
+     },
+     {
+      "date": "2026-12-18",
+      "n": 3
+     },
+     {
+      "date": "2026-12-19",
+      "n": 2
+     },
+     {
+      "date": "2026-12-20",
+      "n": 2
+     },
+     {
+      "date": "2026-12-21",
+      "n": 10
+     },
+     {
+      "date": "2026-12-22",
+      "n": 2
+     }
+    ],
+    "quiet_days": 0
+   },
+   "connector_calls": 0
+  },
+  {
+   "name": "Rustom",
+   "active": true,
+   "sales": {
+    "owned": 11,
+    "owned_open": 6,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "status_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 4,
+    "via_claude": 0,
+    "awaiting_first_action": 0,
+    "first_action_median_hours": 48.7,
+    "first_action_samples": 1
+   },
+   "govt": {
+    "owned": 0,
+    "owned_open": 0,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": "2026-11-23T03:30:00.000Z",
+    "last_unlock_at": "2026-11-23T03:00:00.000Z",
+    "active_days": 0,
+    "range_days": 29,
+    "leads_touched": 0,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 0
+     },
+     {
+      "date": "2026-12-10",
+      "n": 0
+     },
+     {
+      "date": "2026-12-11",
+      "n": 0
+     },
+     {
+      "date": "2026-12-12",
+      "n": 0
+     },
+     {
+      "date": "2026-12-13",
+      "n": 0
+     },
+     {
+      "date": "2026-12-14",
+      "n": 0
+     },
+     {
+      "date": "2026-12-15",
+      "n": 0
+     },
+     {
+      "date": "2026-12-16",
+      "n": 0
+     },
+     {
+      "date": "2026-12-17",
+      "n": 0
+     },
+     {
+      "date": "2026-12-18",
+      "n": 0
+     },
+     {
+      "date": "2026-12-19",
+      "n": 0
+     },
+     {
+      "date": "2026-12-20",
+      "n": 0
+     },
+     {
+      "date": "2026-12-21",
+      "n": 0
+     },
+     {
+      "date": "2026-12-22",
+      "n": 0
+     }
+    ],
+    "quiet_days": 29
+   },
+   "connector_calls": 0
+  },
+  {
+   "name": "Zubin",
+   "active": true,
+   "sales": {
+    "owned": 0,
+    "owned_open": 0,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "status_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0,
+    "via_claude": 0,
+    "awaiting_first_action": 0,
+    "first_action_median_hours": null,
+    "first_action_samples": 0
+   },
+   "govt": {
+    "owned": 2,
+    "owned_open": 2,
+    "added": 19,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 17,
+    "owner_changes": 6,
+    "notes": 3,
+    "forward": 12,
+    "won": 2,
+    "lost": 1,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": "2026-12-22T08:10:00.000Z",
+    "last_unlock_at": "2026-12-21T08:00:00.000Z",
+    "active_days": 7,
+    "range_days": 29,
+    "leads_touched": 19,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 0
+     },
+     {
+      "date": "2026-12-10",
+      "n": 0
+     },
+     {
+      "date": "2026-12-11",
+      "n": 0
+     },
+     {
+      "date": "2026-12-12",
+      "n": 0
+     },
+     {
+      "date": "2026-12-13",
+      "n": 0
+     },
+     {
+      "date": "2026-12-14",
+      "n": 0
+     },
+     {
+      "date": "2026-12-15",
+      "n": 0
+     },
+     {
+      "date": "2026-12-16",
+      "n": 5
+     },
+     {
+      "date": "2026-12-17",
+      "n": 7
+     },
+     {
+      "date": "2026-12-18",
+      "n": 7
+     },
+     {
+      "date": "2026-12-19",
+      "n": 7
+     },
+     {
+      "date": "2026-12-20",
+      "n": 8
+     },
+     {
+      "date": "2026-12-21",
+      "n": 6
+     },
+     {
+      "date": "2026-12-22",
+      "n": 5
+     }
+    ],
+    "quiet_days": 0
+   },
+   "connector_calls": 0
+  },
+  {
+   "name": "Leela",
+   "active": true,
+   "sales": {
+    "owned": 11,
+    "owned_open": 5,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "status_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 5,
+    "via_claude": 0,
+    "awaiting_first_action": 0,
+    "first_action_median_hours": 48.7,
+    "first_action_samples": 1
+   },
+   "govt": {
+    "owned": 0,
+    "owned_open": 0,
+    "added": 0,
+    "archived": 0,
+    "restored": 0,
+    "stage_changes": 0,
+    "owner_changes": 0,
+    "notes": 0,
+    "forward": 0,
+    "won": 0,
+    "lost": 0,
+    "idle": 0
+   },
+   "activity": {
+    "last_action_at": null,
+    "last_unlock_at": null,
+    "active_days": 0,
+    "range_days": 29,
+    "leads_touched": 0,
+    "daily": [
+     {
+      "date": "2026-12-09",
+      "n": 0
+     },
+     {
+      "date": "2026-12-10",
+      "n": 0
+     },
+     {
+      "date": "2026-12-11",
+      "n": 0
+     },
+     {
+      "date": "2026-12-12",
+      "n": 0
+     },
+     {
+      "date": "2026-12-13",
+      "n": 0
+     },
+     {
+      "date": "2026-12-14",
+      "n": 0
+     },
+     {
+      "date": "2026-12-15",
+      "n": 0
+     },
+     {
+      "date": "2026-12-16",
+      "n": 0
+     },
+     {
+      "date": "2026-12-17",
+      "n": 0
+     },
+     {
+      "date": "2026-12-18",
+      "n": 0
+     },
+     {
+      "date": "2026-12-19",
+      "n": 0
+     },
+     {
+      "date": "2026-12-20",
+      "n": 0
+     },
+     {
+      "date": "2026-12-21",
+      "n": 0
+     },
+     {
+      "date": "2026-12-22",
+      "n": 0
+     }
+    ],
+    "quiet_days": null
+   },
+   "connector_calls": 0
+  }
+ ],
+ "team": {
+  "sales": {
+   "owned": 54,
+   "owned_open": 28,
+   "added": 1,
+   "archived": 5,
+   "restored": 0,
+   "status_changes": 13,
+   "owner_changes": 3,
+   "notes": 40,
+   "forward": 13,
+   "won": 0,
+   "lost": 0,
+   "idle": 9,
+   "via_claude": 1,
+   "awaiting_first_action": 2,
+   "first_action_median_hours": 48.7,
+   "first_action_samples": 3
+  },
+  "govt": {
+   "owned": 6,
+   "owned_open": 5,
+   "added": 19,
+   "archived": 0,
+   "restored": 0,
+   "stage_changes": 18,
+   "owner_changes": 6,
+   "notes": 4,
+   "forward": 13,
+   "won": 2,
+   "lost": 1,
+   "idle": 0
+  },
+  "activity": {
+   "active_days": 43,
+   "leads_touched": 74,
+   "daily": [
+    {
+     "date": "2026-12-09",
+     "n": 1
+    },
+    {
+     "date": "2026-12-10",
+     "n": 1
+    },
+    {
+     "date": "2026-12-11",
+     "n": 1
+    },
+    {
+     "date": "2026-12-12",
+     "n": 1
+    },
+    {
+     "date": "2026-12-13",
+     "n": 1
+    },
+    {
+     "date": "2026-12-14",
+     "n": 1
+    },
+    {
+     "date": "2026-12-15",
+     "n": 1
+    },
+    {
+     "date": "2026-12-16",
+     "n": 7
+    },
+    {
+     "date": "2026-12-17",
+     "n": 9
+    },
+    {
+     "date": "2026-12-18",
+     "n": 10
+    },
+    {
+     "date": "2026-12-19",
+     "n": 13
+    },
+    {
+     "date": "2026-12-20",
+     "n": 13
+    },
+    {
+     "date": "2026-12-21",
+     "n": 16
+    },
+    {
+     "date": "2026-12-22",
+     "n": 18
+    }
+   ]
+  },
+  "connector_calls": 0
+ },
+ "rules": {
+  "sales_idle_days": 3,
+  "govt_idle_days": 7
+ },
+ "orphan_deals": []
+}

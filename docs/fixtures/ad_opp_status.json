@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "done": true,
+ "conflicts": {
+  "count": 0,
+  "items": []
+ },
+ "last_gate_failure": null,
+ "rebuild_warnings": []
+}

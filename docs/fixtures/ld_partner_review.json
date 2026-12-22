@@ -1,0 +1,65 @@
+{
+ "ok": true,
+ "groups": [
+  {
+   "is_test": false,
+   "text": "Direct",
+   "deal_count": 17,
+   "archived_deal_count": 0,
+   "tender_count": 0,
+   "archived_tender_count": 0,
+   "partly_linked_deal_count": 0,
+   "partly_linked_tender_count": 0,
+   "suggestions": [],
+   "may_name_several": false
+  },
+  {
+   "is_test": false,
+   "text": "Vantage Systems Integrators",
+   "deal_count": 17,
+   "archived_deal_count": 1,
+   "tender_count": 0,
+   "archived_tender_count": 0,
+   "partly_linked_deal_count": 0,
+   "partly_linked_tender_count": 0,
+   "suggestions": [],
+   "may_name_several": false
+  },
+  {
+   "is_test": false,
+   "text": "Legacy Reseller Text",
+   "deal_count": 1,
+   "archived_deal_count": 0,
+   "tender_count": 0,
+   "archived_tender_count": 0,
+   "partly_linked_deal_count": 0,
+   "partly_linked_tender_count": 0,
+   "suggestions": [],
+   "may_name_several": false
+  },
+  {
+   "is_test": false,
+   "text": "Legacy Tender SI",
+   "deal_count": 0,
+   "archived_deal_count": 0,
+   "tender_count": 1,
+   "archived_tender_count": 0,
+   "partly_linked_deal_count": 0,
+   "partly_linked_tender_count": 0,
+   "suggestions": [],
+   "may_name_several": false
+  },
+  {
+   "is_test": false,
+   "text": "Referral",
+   "deal_count": 16,
+   "archived_deal_count": 1,
+   "tender_count": 0,
+   "archived_tender_count": 0,
+   "partly_linked_deal_count": 0,
+   "partly_linked_tender_count": 0,
+   "suggestions": [],
+   "may_name_several": false
+  }
+ ]
+}

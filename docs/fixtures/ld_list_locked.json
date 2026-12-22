@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "can_edit": false,
+ "auth": "no",
+ "contacts_visible": false,
+ "me": null,
+ "owners": [],
+ "default_owner": "",
+ "stale_days": 3,
+ "leads": [],
+ "locked": true
+}
